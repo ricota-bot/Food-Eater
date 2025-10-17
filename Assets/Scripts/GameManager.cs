@@ -23,12 +23,12 @@ public class GameManager : MonoBehaviour
     {
         this.score += score;
 
-        UpdateTextUI(score.ToString());
+        UpdateTextUI(score);
     }
 
 
-    private void UpdateTextUI(string value)
+    private void UpdateTextUI(int value)
     {
-        scoreText.text = value;
+        scoreText.text = value.ToString();
     }
 }

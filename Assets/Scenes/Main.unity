@@ -166,7 +166,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
   moveSpeed: 2
-  rotateAmount: 0
+  rotateAmount: 2
 --- !u!50 &518196269
 Rigidbody2D:
   serializedVersion: 5
